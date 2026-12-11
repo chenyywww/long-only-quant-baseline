@@ -1,0 +1,22 @@
+{
+  "account": "bitbank_spot_v2",
+  "model": "spot",
+  "venue": "bitbank",
+  "currency": "JPY",
+  "capital": "1000000",
+  "price_collar": "0.05",
+  "long": "BTC/JPY",
+  "symbols": {
+    "BTC/JPY": {
+      "multiplier": "1",
+      "step": "0.0001",
+      "tick": "1",
+      "min_qty": "0.0001",
+      "max_qty": "1",
+      "fee_bps": {
+        "maker": "0",
+        "taker": "10"
+      }
+    }
+  }
+}

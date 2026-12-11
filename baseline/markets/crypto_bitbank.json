@@ -1,0 +1,19 @@
+{
+  "_notes": "bitbank spot, hourly bars. BTC/JPY fees since 2026-02-02: maker 0%, taker 0.10%. Taker execution assumed.",
+  "name": "crypto_bitbank",
+  "currency": "JPY",
+  "timezone": "UTC",
+  "bars_per_day": 24,
+  "bars_per_year": 8760,
+  "exec_delay_bars": 1,
+  "exec_price": "close",
+  "qty_step": 0.0001,
+  "min_qty": 0.0001,
+  "buy_lot": 0,
+  "odd_lot_sell": true,
+  "settlement_days": 0,
+  "price_limits": false,
+  "min_notional": 0,
+  "slippage_bps": 1,
+  "fees": [{"name": "taker", "side": "both", "bps": 10}]
+}

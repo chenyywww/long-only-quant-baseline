@@ -1,0 +1,23 @@
+{
+  "_notes": "China A-shares, daily bars, execute next open. T+1; buy in 100-share lots, odd lots only when exiting; price limits from per-bar limit_up/limit_down columns (10%/20%/5% depending on board). Commission 2.5bp min 5 CNY (broker dependent), stamp duty 5bp sell only (since 2023-08-28), transfer fee 0.1bp.",
+  "name": "cn_ashare",
+  "currency": "CNY",
+  "timezone": "Asia/Shanghai",
+  "bars_per_day": 1,
+  "bars_per_year": 244,
+  "exec_delay_bars": 1,
+  "exec_price": "open",
+  "qty_step": 1,
+  "min_qty": 1,
+  "buy_lot": 100,
+  "odd_lot_sell": true,
+  "settlement_days": 1,
+  "price_limits": true,
+  "min_notional": 0,
+  "slippage_bps": 5,
+  "fees": [
+    {"name": "commission", "side": "both", "bps": 2.5, "min": 5},
+    {"name": "stamp_duty", "side": "sell", "bps": 5},
+    {"name": "transfer", "side": "both", "bps": 0.1}
+  ]
+}

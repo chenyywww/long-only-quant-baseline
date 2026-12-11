@@ -1,0 +1,33 @@
+# Whitelist: only the curated public part of this workspace is tracked.
+# Market data, paper accounts, logs, caches and legacy experiments stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.lock
+!/setup.cmd
+!/baseline_live.cmd
+
+!/baseline/
+
+!/docs/
+/docs/*
+!/docs/LONG_ONLY_BASELINE.md
+
+!/BTC_JPY_5min_ML/
+/BTC_JPY_5min_ML/*
+!/BTC_JPY_5min_ML/fetch_trades.py
+!/BTC_JPY_5min_ML/fetch_binance.py
+!/BTC_JPY_5min_ML/fetch_fx.py
+!/BTC_JPY_5min_ML/recorder.py
+!/BTC_JPY_5min_ML/research/
+/BTC_JPY_5min_ML/research/cache/
+
+!/trade_ops/
+/trade_ops/*
+!/trade_ops/desk.py
+!/trade_ops/profiles/
+/trade_ops/profiles/*
+!/trade_ops/profiles/spot.json
+
+__pycache__/
+*.pyc

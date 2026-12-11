@@ -1,0 +1,19 @@
+{
+  "_notes": "US equities/ETFs, daily bars, decide after close, execute next open. Zero commission broker; SEC fee on sells (rate changes yearly - update). Fractional shares off.",
+  "name": "us_stock",
+  "currency": "USD",
+  "timezone": "America/New_York",
+  "bars_per_day": 1,
+  "bars_per_year": 252,
+  "exec_delay_bars": 1,
+  "exec_price": "open",
+  "qty_step": 1,
+  "min_qty": 1,
+  "buy_lot": 0,
+  "odd_lot_sell": true,
+  "settlement_days": 0,
+  "price_limits": false,
+  "min_notional": 0,
+  "slippage_bps": 3,
+  "fees": [{"name": "sec_fee", "side": "sell", "bps": 0.278}]
+}
